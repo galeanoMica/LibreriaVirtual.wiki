@@ -5,7 +5,14 @@ Proyecto de libreria virtual, desarrollado en el lenguaje Java.
 
 Integrantes del grupo: 
 
-Galeano Micaela 
-Godoy Nicolas
-Paez Matias
-Soto Ivan
+Galeano Micaela (galeanoMica)
+
+Godoy Nicolas (NicolasGodoy1)
+
+Molina Karina (kriina023)
+
+Paez Matias (MatiasPaez94)
+
+Soto Ivan (ivan95soto)
+
+
